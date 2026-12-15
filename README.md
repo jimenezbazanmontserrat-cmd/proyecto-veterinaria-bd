@@ -532,4 +532,4 @@ Cómo funciona:
 
 ## &nbsp;Autores
 
-* **\[Antonio Santos Helena y Jimenez Bazan Montserrat\]** — \[(https://github.com/jimenezbazanmontserrat-cmd/proyecto-veterinaria-bd.git)\]
+* **\[Antonio Santos Helena y Jimenez Bazan Montserrat\]** — https://github.com/jimenezbazanmontserrat-cmd/proyecto-veterinaria-bd.git)
